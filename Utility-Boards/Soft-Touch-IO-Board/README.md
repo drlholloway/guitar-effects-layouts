@@ -2,7 +2,7 @@
 ### Not Verified, all this can change
 
 > [!NOTE]
-> This board hasn't been built yet.
+> This board hasn't been built and tested as it is, but the same power protection and soft touch bypass circuit is in use in pedals I sell, so it should work.
 
 > [!IMPORTANT]
 > The footswitch does nothing until the ATtiny412 is programmed. Flash it with the [Sheepylove MCU code](https://github.com/szukalski/sheepylove-mcu) (the `ATtiny412` folder) over the UPDI pads.
