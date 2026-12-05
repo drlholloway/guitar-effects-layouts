@@ -17,7 +17,7 @@ A 125B jack-end board: DC jack with power protection, input and output jacks, an
 
 | File | Description |
 |------|-------------|
-| [GERBER-Soft-Touch-IO-Board-r2026-12-04.zip](GERBER-Soft-Touch-IO-Board-r2026-12-04.zip) | PCB gerbers |
+| [GERBER-Soft-Touch-IO-Board-r2026-12-05.zip](GERBER-Soft-Touch-IO-Board-r2026-12-05.zip) | PCB gerbers |
 | [BOM-Soft-Touch-IO-Board.csv](BOM-Soft-Touch-IO-Board.csv) | Assembly BOM for the SMD parts (LCSC part numbers) |
 | [CPL-Soft-Touch-IO-Board.csv](CPL-Soft-Touch-IO-Board.csv) | Assembly placement file for the SMD parts |
 | [soft-touch-io-board-schematic.svg](soft-touch-io-board-schematic.svg) | Schematic |
