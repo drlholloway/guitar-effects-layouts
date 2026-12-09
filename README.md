@@ -18,7 +18,7 @@ Guitar Effect Pedal Layouts that I've made for sharing with everyone.
 
 ## Utility boards
 
-Footswitch, toggle and jack boards that make the off-board wiring of a pedal easier.
+Footswitch, toggle, jack and routing boards that make the off-board wiring of a pedal easier.
 
 | Board | Status | Wiki | Files |
 |-------|--------|------|-------|
@@ -26,6 +26,7 @@ Footswitch, toggle and jack boards that make the off-board wiring of a pedal eas
 | **3PDT Kitchen Sink Board** - A 3PDT footswitch board with pads for everything: DC jack, input and output jacks, battery, LED (with its resistor) and the effect board. | Verified | [Wiki page](https://github.com/drlholloway/guitar-effects-layouts/wiki/3PDT-Kitchen-Sink-Board) | [Utility-Boards/3PDT-Kitchen-Sink-Board/](Utility-Boards/3PDT-Kitchen-Sink-Board) |
 | **3PDT LED Board** - A 3PDT footswitch board with the status LED, its resistor and a brightness trimmer on the board. | Verified | [Wiki page](https://github.com/drlholloway/guitar-effects-layouts/wiki/3PDT-LED-Board) | [Utility-Boards/3PDT-LED-Board/](Utility-Boards/3PDT-LED-Board) |
 | **3PDT Utility Board** - A small true bypass 3PDT footswitch board with JI / In / Gnd / Sw / Out / JO pads. | Verified | [Wiki page](https://github.com/drlholloway/guitar-effects-layouts/wiki/3PDT-Utility-Board) | [Utility-Boards/3PDT-Utility-Board/](Utility-Boards/3PDT-Utility-Board) |
+| **4P3T Circuit Order and Blender** - A buffered effect order switcher on a rotary switch: FX1 into FX2, both in parallel with a blend control, or FX2 into FX1, with a phase switch on the second return. Narrow enough to stand between two 125B-size boards in a 1590DD. | Not verified | [Wiki page](https://github.com/drlholloway/guitar-effects-layouts/wiki/4P3T-Circuit-Order-and-Blender) | [Utility-Boards/4P3T-Circuit-Order-and-Blender/](Utility-Boards/4P3T-Circuit-Order-and-Blender) |
 | **4PDT Order Switcher** - A toggle switch board that swaps the order of two effects (S1 then S2, or S2 then S1), with a bicolor LED that shows which order is selected. | Not verified (wiring verified in another build) | [Wiki page](https://github.com/drlholloway/guitar-effects-layouts/wiki/4PDT-Order-Switcher) | [Utility-Boards/4PDT-Order-Switcher/](Utility-Boards/4PDT-Order-Switcher) |
 | **Soft Touch IO Board** - A 125B jack-end board: DC jack with power protection, input and output jacks, and relay soft-touch bypass run by an ATtiny412 (needs the Sheepylove MCU firmware). | Not verified (circuit proven in other builds) | [Wiki page](https://github.com/drlholloway/guitar-effects-layouts/wiki/Soft-Touch-IO-Board) | [Utility-Boards/Soft-Touch-IO-Board/](Utility-Boards/Soft-Touch-IO-Board) |
 
