@@ -38,6 +38,7 @@ Free boards by other designers, hosted here with their permission. The license b
 |-------|---------|-----|------|-------|
 | Boneyard Hoof | Chuck D. Bones | Naegele Audio | [Wiki page](https://github.com/drlholloway/guitar-effects-layouts/wiki/Boneyard-Hoof) | [Boneyard-Hoof/](Boneyard-Hoof) |
 | Hybrid Fuzz Driver Deluxe | Chuck D. Bones | Naegele Audio | [Wiki page](https://github.com/drlholloway/guitar-effects-layouts/wiki/Hybrid-Fuzz-Driver-Deluxe) | [Hybrid-Fuzz-Driver-Deluxe/](Hybrid-Fuzz-Driver-Deluxe) |
+| Latent Lemon Hurts (not verified) | Latent Lemon Audio, schematic by Naegele Audio | Cryptid Effects | [Wiki page](https://github.com/drlholloway/guitar-effects-layouts/wiki/Latent-Lemon-Hurts) | [Latent-Lemon-Hurts/](Latent-Lemon-Hurts) |
 
 ## Hosted turret layouts
 
