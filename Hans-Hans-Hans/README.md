@@ -1,5 +1,5 @@
 # Hans Hans Hans
-### Not verified
+### Verified
 
 A PCB and faceplate for a PT2399 fuzz delay of my own: a BS170 and a TL072 comparator square up the guitar ahead of the delay, with feedback that runs away, an LFO on the delay time and a clean blend. Nine pots, 1590BB enclosure in portrait.
 
